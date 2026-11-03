@@ -1,0 +1,13 @@
+/* styles.css */
+body { font-family: Vazirmatn, Tahoma, sans-serif; background: #0f1413; color: #e9ede9; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+h1 { color: #2fc6ce; }
+input { width: 100%; margin: 0.5rem 0; padding: 0.7rem; box-sizing: border-box;
+  background: #151b19; color: #e9ede9; border: 1px solid #253029; border-radius: 8px; }
+button { background: #2fc6ce; color: #06130b; border: 0; padding: 0.7rem 1.4rem;
+  border-radius: 8px; font-size: 1rem; cursor: pointer; }
+.status { color: #98a49e; }
+.cards { margin-top: 1rem; }
+.card { background: #151b19; border-radius: 8px; padding: 1rem; margin-bottom: 0.7rem; }
+.card .q { font-weight: bold; margin: 0 0 0.4rem; }
+.card .a { color: #98a49e; margin: 0; }

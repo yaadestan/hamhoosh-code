@@ -1,0 +1,13 @@
+/* styles.css */
+body { font-family: Vazirmatn, Tahoma, sans-serif; background: #0f1413; color: #e9ede9; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+h1 { color: #2fc6ce; }
+input, textarea { width: 100%; margin: 0.5rem 0; padding: 0.7rem; box-sizing: border-box;
+  background: #151b19; color: #e9ede9; border: 1px solid #253029; border-radius: 8px; }
+textarea { min-height: 8rem; }
+button { background: #2fc6ce; color: #06130b; border: 0; padding: 0.7rem 1.4rem;
+  border-radius: 8px; font-size: 1rem; cursor: pointer; }
+button:disabled { opacity: 0.6; }
+.status { color: #98a49e; }
+.answer { white-space: pre-wrap; margin-top: 1rem; padding: 1rem;
+  background: #151b19; border-radius: 8px; min-height: 2rem; }
